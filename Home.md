@@ -17,7 +17,11 @@ you may also want to include the es6 polyfill. Both of these should be before yo
 
 ### NPM
 
-More complicated uses should get seisplotjs via [NPM](https://www.npmjs.com/package/seisplotjs). Create a NPM project, basically a directory with a package.json and then `npm install --save seisplotjs`. NPM will handle pulling in seisplotjs along
+More complicated uses should get [seisplotjs via NPM](https://www.npmjs.com/package/seisplotjs). Create a NPM project, basically a directory with a package.json and then 
+
+```npm install --save seisplotjs``` 
+
+NPM will handle pulling in seisplotjs along
 with the dependencies. See the [NPM docs](https://docs.npmjs.com/) for more information.
 
 
