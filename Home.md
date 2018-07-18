@@ -9,7 +9,7 @@ Releases packaged as a standalone javascript library suitable for direct use in 
 you may also want to include the es6 polyfill. Both of these should be before your own javascript. There will be a global `seisplotjs` variable which allows access to all the functionality.
 ```
 <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/6.26.0/polyfill.min.js"></script>
-<script src="http://www.seis.sc.edu/downloads/seisplotjs/seisplotjs_1.1.0_standalone.js"></script>
+<script src="http://www.seis.sc.edu/downloads/seisplotjs/seisplotjs_1.2.0_standalone.js"></script>
 <script>
 \\ your code here
 </script>
