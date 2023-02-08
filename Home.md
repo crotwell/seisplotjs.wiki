@@ -5,12 +5,11 @@ Depending on what you are trying to do, there are two main ways to use seisplotj
 
 ### Standalone
 
-Releases packaged as a standalone javascript library suitable for direct use in a browser can be found here: [http://www.seis.sc.edu/downloads/seisplotjs/](http://www.seis.sc.edu/downloads/seisplotjs/). This file can either be linked directly from your html page or downloaded and hosted on your server. Depending on which web browsers you wish to support, 
-you may also want to include the es6 polyfill. Both of these should be before your own javascript. There will be a global `seisplotjs` variable which allows access to all the functionality.
+Releases packaged as a standalone javascript library suitable for direct use in a browser can be found here: [http://www.seis.sc.edu/downloads/seisplotjs/](http://www.seis.sc.edu/downloads/seisplotjs/). This file can either be linked directly from your html page or downloaded and hosted on your server. 
 ```
-<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/6.26.0/polyfill.min.js"></script>
-<script src="http://www.seis.sc.edu/downloads/seisplotjs/seisplotjs_2.0.0_standalone.js"></script>
-<script>
+<script type="module">
+import * as sp from "./seisplotjs_3.0.0_standalone.mjs";
+
 \\ your code here
 </script>
 ```
