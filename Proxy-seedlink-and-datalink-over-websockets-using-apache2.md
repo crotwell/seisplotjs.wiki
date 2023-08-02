@@ -32,6 +32,7 @@ and then in your site's conf file:
         ProxyPassReverse "/ringserver" "http://localhost:6382"
     </IfModule>
 ```
+and restart or reload apache, `sudo apachectl graceful`.
 
 It is important that the items on the right hand side are `ws://` or `http://` as this is the connection to ringserver and
 it only allows non-secure `ws` and `http` protocols. This is true even if you are configuring Apache to listen to `https`.
