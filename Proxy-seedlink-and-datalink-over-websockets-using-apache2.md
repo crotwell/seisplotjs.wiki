@@ -35,21 +35,23 @@ and then in your site's conf file:
 
 It is important that the items on the right hand side are `ws://` or `http://` as this is the connection to ringserver and
 it only allows non-secure `ws` and `http` protocols. This is true even if you are configuring Apache to listen to `https`.
-The connection from Apache out to the world can be `https` and `ws`, but the proxied connection from Apache to ringserver
-must be `ws` and `http`.
+The connection from Apache out to the world can be `https` and `wss`, but the proxied connection from Apache to ringserver
+must be `http` and `ws`.
 
 Then try a url like:
 ```
 http://your.server.name/ringserver/id
 ```
-and then modify your realtime js file to connect to
+to verify that the basic http proxy works. If this fails, then the websocket won't work either as a websocket starts as a http connection that then upgrades to a websocket.
+ 
+If that is ok, then modify your realtime js file to connect to
 ```
 ws://your.server.name/ringserver/datalink
 ```
-like:
+or `wss` if you are doing secure connection. Modify the javascript like:
 ```
 const datalink = new seisplotjs.datalink.DataLinkConnection(
-  "ws://thecloud.seis.sc.edu/ringserver/datalink",
+  "ws://your.server.name/ringserver/datalink",
     packetHandler,
     errorFn);
 ```
