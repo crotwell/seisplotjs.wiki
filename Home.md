@@ -8,7 +8,7 @@ Depending on what you are trying to do, there are two main ways to use seisplotj
 Releases packaged as a standalone javascript library suitable for direct use in a browser can be found here: [http://www.seis.sc.edu/downloads/seisplotjs/](http://www.seis.sc.edu/downloads/seisplotjs/). This file can either be linked directly from your html page or downloaded and hosted on your server. 
 ```
 <script type="module">
-import * as sp from "./seisplotjs_3.0.0_standalone.mjs";
+import * as sp from "./seisplotjs_3.1.1_standalone.mjs";
 
 \\ your code here
 </script>
